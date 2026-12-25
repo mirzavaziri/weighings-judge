@@ -1,0 +1,15 @@
+{
+  "title": "Code for: How many weighings does it take to convince a judge?",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Verification code accompanying the paper by Madjid Mirzavaziri and Daniel Yaqubi on proving to a judge, with a balance scale, which of n genuine and n heavier counterfeit coins is which. The script counts consistent hypotheses exactly, searches all one- and two-weighing placements (w(n) = 1 exactly for n <= 2, w(n) = 2 exactly for n = 3, 4, and the unequal case w(4,4) = 2 < 3 = w(4,5)), checks the halving strategy, the twelve-pair and thirty-two-pair designs, the sign-matrix theorem on every admissible matrix of size at most 3 and on the 87-pair example, the bordering lemma, and the maximum entry sums S(k) for k <= 4.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["coin weighing", "certificates", "sign matrices", "inverse-nonnegative matrices", "combinatorial search"],
+  "related_identifiers": [
+    {"identifier": "https://mirzavaziri.arith.land/papers/weighings-judge/", "relation": "isSupplementTo", "resource_type": "publication-preprint"}
+  ]
+}
