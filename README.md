@@ -3,6 +3,8 @@
 Verification code for the paper *How many weighings does it take to convince a judge?* by
 **Madjid Mirzavaziri** and **Daniel Yaqubi** ([paper page](https://mirzavaziri.arith.land/papers/weighings-judge/)).
 
+Archived version: [doi:10.5281/zenodo.25633069](https://doi.org/10.5281/zenodo.25633069).
+
 An expert knows which of n genuine and n heavier counterfeit coins is which and must prove it to a judge
 with a balance scale, always putting equally many coins on the two pans. The paper finds the least number
 of weighings w(n) for small n (so Freivald's seven-against-seven puzzle needs exactly three), builds
